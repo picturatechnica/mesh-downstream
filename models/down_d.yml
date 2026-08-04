@@ -1,0 +1,4 @@
+models:
+  - name: down_d
+    config:
+      access: public
