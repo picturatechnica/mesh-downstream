@@ -1,1 +1,1 @@
-select * from {{ ref('mesh_upstream', 'up_a') }}
+select * from {{ ref('down_b') }}
